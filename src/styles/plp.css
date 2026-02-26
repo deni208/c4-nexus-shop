@@ -1,0 +1,150 @@
+:root{
+  --ink:#111827;
+  --muted:#6b7280;
+  --line:rgba(17,24,39,.14);
+  --line2:rgba(17,24,39,.08);
+}
+
+body{
+  background:#fff;
+  color:var(--ink);
+}
+
+
+.plp-header{
+  background:#fff;
+}
+
+/* page spacing */
+.plp-page{
+  padding-top: 18px;
+  padding-bottom: 28px;
+}
+
+/* category */
+.cat-title{
+  font-size: 34px;
+  font-weight: 700;
+  letter-spacing: .02em;
+  margin: 0;
+}
+.cat-sub{
+  color: var(--muted);
+  margin: 6px 0 0 0;
+  font-size: 14px;
+}
+
+
+.plp-toolbar{
+  margin-top: 14px;
+  padding: 12px 0;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+
+.plp-toolbar .meta{
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.plp-toolbar .toolbar-btn{
+  border: 1px solid var(--line);
+  background: #fff;
+  border-radius: 10px;
+  padding: 10px 12px;
+}
+
+.plp-toolbar .toolbar-select{
+  border: 0;
+  border-bottom: 1px solid var(--line);
+  border-radius: 0;
+  padding-left: 0;
+  padding-right: 26px;
+}
+
+
+.filters-flat{
+  border: 1px solid var(--line2);
+  border-radius: 12px;
+  padding: 16px;
+}
+
+
+.product-tile{
+  border: 1px solid var(--line2);
+  border-radius: 14px;
+  overflow: hidden;
+  background:#fff;
+  transition: transform .12s ease;
+}
+.product-tile:hover{
+  transform: translateY(-2px);
+}
+
+.product-img{
+  height: 240px;
+  object-fit: cover;
+  background:#f3f4f6;
+}
+
+.product-name{
+  font-size: 13px;
+  letter-spacing: .04em;
+  text-transform: uppercase;
+  margin: 0 0 6px 0;
+}
+
+.product-desc{
+  color: var(--muted);
+  font-size: 12px;
+  margin: 0 0 10px 0;
+}
+
+.price{
+  font-weight: 600;
+}
+.old-price{
+  color: var(--muted);
+  text-decoration: line-through;
+  margin-left: 10px;
+  font-weight: 400;
+}
+
+/* minimal button */
+.btn-min{
+  border: 1px solid var(--ink);
+  background: var(--ink);
+  color: #fff;
+  border-radius: 10px;
+  padding: 10px 12px;
+}
+.btn-min:hover{
+  background:#000;
+  border-color:#000;
+}
+
+/* sticky filters desktop */
+@media (min-width: 992px){
+  .plp-filters-sticky{
+    position: sticky;
+    top: 86px;
+  }
+}
+.rating {
+  color: #111827;
+  opacity: 0.85;
+}
+
+
+.plp-footer{
+  border-top: 1px solid var(--line);
+  padding: 18px 0;
+}
+.plp-footer a{
+  color: var(--muted);
+  text-decoration:none;
+}
+.plp-footer a:hover{
+  color: var(--ink);
+  text-decoration:underline;
+}
